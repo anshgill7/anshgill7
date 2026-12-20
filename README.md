@@ -5,6 +5,7 @@
 **Software, Applied AI & Interactive Systems Builder**  
 *B.Tech CSE (AI & ML), Class of 2028 · Solving practical problems and shipping tech I actually enjoy using.*
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-anshgill7.github.io-2F81F7?style=flat-square&logo=googlechrome&logoColor=white)](https://anshgill7.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-anshjyot--singh--gill-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/anshjyot-singh-gill)
 [![itch.io](https://img.shields.io/badge/Play_My_Games-itch.io-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white)](https://ansh-gill7.itch.io/)
 [![Email](https://img.shields.io/badge/Email-anshjyotgill10%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:anshjyotgill10@gmail.com)
@@ -63,6 +64,7 @@
 
 **Open to Work:** Seeking Software Engineering, Backend, Applied AI/ML, or Unity Game Dev internships (India — remote or willing to relocate).
 
+- **Portfolio:** [anshgill7.github.io](https://anshgill7.github.io)
 - **LinkedIn:** [linkedin.com/in/anshjyot-singh-gill](https://linkedin.com/in/anshjyot-singh-gill)
 - **Playable Games:** [ansh-gill7.itch.io](https://ansh-gill7.itch.io/)
 - **Email:** `anshjyotgill10@gmail.com`
