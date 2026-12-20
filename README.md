@@ -49,14 +49,14 @@
 
 ---
 
-### GitHub Activity
+<!-- ### GitHub Activity
 
 <div align="center">
   <img height="155" src="https://github-readme-stats.vercel.app/api?username=anshgill7&show_icons=true&hide_border=true&theme=transparent&title_color=2F81F7&icon_color=2F81F7" alt="GitHub Stats" />
   <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anshgill7&layout=compact&hide_border=true&theme=transparent&title_color=2F81F7&langs_count=6" alt="Top Languages" />
   <br />
   <img height="150" src="https://streak-stats.demolab.com?user=anshgill7&hide_border=true&theme=transparent&ring=2F81F7&fire=2F81F7&currStreakLabel=2F81F7" alt="GitHub Streak" />
-</div>
+</div> -->
 
 ---
 
